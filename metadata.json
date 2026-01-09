@@ -1,0 +1,5 @@
+{
+  "name": "Trivial AI Master",
+  "description": "Un juego de trivial multijugador con tablero digital y preguntas generadas por IA de Gemini.",
+  "requestFramePermissions": []
+}
